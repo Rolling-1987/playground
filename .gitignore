@@ -1,0 +1,21 @@
+build/
+out/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# IDE configs
+.vscode/
+.idea/
+
+# Keil uVision
+*.uvguix.*
+*.uvoptx
+Listings/
+Objects/
+
+# STM32CubeMX
+*.ioc-bak
